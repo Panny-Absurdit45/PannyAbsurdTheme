@@ -7,6 +7,9 @@ desktop.ini
 .vscode/
 .idea/
 
+# Files waiting to be deleted by hand
+_to_delete/
+
 # Local Obsidian test vault config
 .obsidian/
 node_modules/

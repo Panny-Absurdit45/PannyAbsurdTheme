@@ -1,6 +1,6 @@
-# panny absurdit45
+# PannyAbsurdTheme
 
-![Panny Absurdit45 banner](./Banner_Panny_Absurdit45_Obsidian_Theme_1.png)
+![PannyAbsurdTheme banner](./Banner_Panny_Absurdit45_Obsidian_Theme_1.png)
 
 > *a student of anything*
 
@@ -32,14 +32,14 @@ no external network calls, no remote css imports, and no forced overrides.
 ### from obsidian community themes
 
 1. open **settings → appearance → themes → manage**.
-2. search for **Panny Absurdit45** and select **install and use**.
+2. search for **PannyAbsurdTheme** and select **install and use**.
 3. toggle **base color scheme** between *dark* (cosmic night) and *light* (daylight cloud).
 
 ### manual install
 
-1. create `<your-vault>/.obsidian/themes/Panny Absurdit45/`.
+1. create `<your-vault>/.obsidian/themes/PannyAbsurdTheme/`.
 2. copy `manifest.json` and `theme.css` from the latest github release into that folder.
-3. restart obsidian and select **Panny Absurdit45** in **settings → appearance → themes**.
+3. restart obsidian and select **PannyAbsurdTheme** in **settings → appearance → themes**.
 
 ## customization (optional)
 
@@ -60,4 +60,4 @@ this theme prefers **lexend** (ui/notes) and **jetbrains mono** (code) when inst
 
 ## license
 
-[MIT](./LICENSE) — © 2026 Panny Absurdit45 | [Visit my Personal Website](https://main.pannyabsurdit45.workers.dev)
+[MIT](./LICENSE) — © 2026 Panny-Absurdit45 | [Visit my Personal Website](https://main.pannyabsurdit45.workers.dev)

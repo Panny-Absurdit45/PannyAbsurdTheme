@@ -1,5 +1,5 @@
 /* =========================================================================
-   Panny Absurdit45 v1.0.0
+   PannyAbsurdTheme v1.0.0
    "a student of anything" · 45 + i = Absurditas
    Palette: Blu Assurdo #557AFF | Giallo Banana #FFE500 | Verde Natura #01BF43
    Offline-safe: zero external network requests, zero remote CSS imports, zero forced overrides
@@ -7,7 +7,7 @@
    ========================================================================= */
 
 /* @settings
-name: Panny Absurdit45 Settings
+name: PannyAbsurdTheme Settings
 id: panny-absurdit45-settings
 settings:
   - id: panny-info-header
@@ -450,7 +450,7 @@ body {
   --background-modifier-border: #B4C4FF;
   --background-modifier-border-hover: #557AFF;
   --background-modifier-border-focus: #557AFF;
-  --background-modifier-form-field: #0B1126;
+  --background-modifier-form-field: #FFFFFF;
   --background-modifier-error: rgba(200, 30, 58, 0.18);
   --background-modifier-success: rgba(1, 191, 67, 0.18);
   --background-modifier-cover: rgba(0, 0, 0, 0.56);
