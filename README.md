@@ -117,6 +117,10 @@ Requires the community plugin **Style Settings** (settings section ID: `panny-ab
   3. Attach `theme.css` and `manifest.json` to the GitHub release.
 - **Screenshot hygiene** – store images in `docs/screenshots/` using only lowercase letters, digits, and hyphens (for example `cover.png`, `full-brand-desktop.jpg`). Before committing them, crop or retake any shot that reveals private vault folder names, personal paths, plugin lists, or non-English UI text.
 
+## ⚠️ Disclaimer
+
+This theme is still under developement, it may have errors and will change over time.
+
 ## License
 
 [MIT](LICENSE) – made by [Panny-Absurdit45](https://github.com/Panny-Absurdit45).
