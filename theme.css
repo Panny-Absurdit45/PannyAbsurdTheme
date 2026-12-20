@@ -1,7 +1,7 @@
 /* =========================================================================
    PannyAbsurdTheme v1.0.0
    "a student of anything" · 45 + i = Absurditas
-   Palette: Blu Assurdo #557AFF | Giallo Banana #FFE500 | Verde Natura #01BF43
+   Palette: absurd blue #557AFF | banana yellow #FFE500 | green nature #01BF43
    Offline-safe: zero external network requests, zero remote CSS imports, zero forced overrides
    Note: Lexend & JetBrains Mono are used only if installed locally; otherwise clean system fallbacks apply.
    ========================================================================= */
@@ -12,7 +12,7 @@ id: panny-absurdit45-settings
 settings:
   - id: panny-info-header
     title: "panny absurdit45 — a student of anything"
-    description: "45 + i • Palette: Blu Assurdo #557AFF, Giallo Banana #FFE500, Verde Natura #01BF43"
+    description: "45 + i • Palette: absurd blue #557AFF, banana yellow #FFE500, green nature #01BF43"
     type: heading
     level: 2
     collapsed: false
@@ -29,7 +29,7 @@ settings:
         value: panny-dark-vivid
   - id: panny-h1-pill
     title: Pill-style green H1 headings
-    description: "Wraps main H1 titles in a rounded Verde Natura badge"
+    description: "Wraps main H1 titles in a rounded green nature badge"
     type: class-toggle
     default: false
   - id: panny-palette-heading
@@ -38,17 +38,17 @@ settings:
     level: 3
     collapsed: true
   - id: color-blue
-    title: Blu Assurdo (--color-blue)
+    title: absurd blue (--color-blue)
     type: variable-color
     format: hex
     default: '#557AFF'
   - id: color-yellow
-    title: Giallo Banana (--color-yellow)
+    title: banana yellow (--color-yellow)
     type: variable-color
     format: hex
     default: '#FFE500'
   - id: color-green
-    title: Verde Natura (--color-green)
+    title: green nature (--color-green)
     type: variable-color
     format: hex
     default: '#01BF43'
